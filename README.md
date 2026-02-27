@@ -67,5 +67,5 @@ This simulation study evaluates statistical techniques for addressing Missing No
 
 - RData saved models
 
-Publication-ready plots
+- Publication-ready plots
 
